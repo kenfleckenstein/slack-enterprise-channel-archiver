@@ -1,0 +1,31 @@
+{
+    "display_information": {
+        "name": "Inactive Channel Archiver",
+        "description": "Admin tool to identify and archive channels with no activity in 18+ months across Enterprise Grid workspaces",
+        "background_color": "#2c2d30"
+    },
+    "features": {
+        "bot_user": {
+            "display_name": "Inactive Channel Archiver",
+            "always_online": false
+        }
+    },
+    "oauth_config": {
+        "scopes": {
+            "user": [
+                "admin.conversations:read",
+                "admin.conversations:write"
+            ],
+            "bot": [
+                "channels:read"
+            ]
+        },
+        "pkce_enabled": false
+    },
+    "settings": {
+        "org_deploy_enabled": true,
+        "socket_mode_enabled": false,
+        "token_rotation_enabled": false,
+        "is_mcp_enabled": false
+    }
+}
