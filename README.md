@@ -23,7 +23,7 @@ Some channels visible in your org are hosted by an external organization — a S
 
 **1. Clone the repo and create a virtual environment:**
 ```bash
-git clone https://github.com/your-username/slack-enterprise-channel-archiver.git
+git clone https://github.com/s0upvsworld/slack-enterprise-channel-archiver.git
 cd slack-enterprise-channel-archiver
 python3 -m venv .venv
 source .venv/bin/activate
